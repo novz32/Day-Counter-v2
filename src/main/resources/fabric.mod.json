@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "daycounter",
+  "version": "${version}",
+  "name": "Day Counter+ V2",
+  "description": "Day Counter+ V2 is a modification of the original mod created by justwilly.\n\nThis version focuses on adding additional HUD information and improving multiplayer compatibility.\n\nThe mod displays the current day, your coordinates and the in-game time in a 24-hour format above the hotbar, in a simple overlay.\n\nNew in this version: a day-only display mode, customizable accent colors and a settings menu opened with K.",
+  "authors": [
+    "Novz"
+  ],
+  "license": "ARR",
+  "icon": "assets/daycounter/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.daycounter.DayCounterClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.4",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
